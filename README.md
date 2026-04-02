@@ -152,3 +152,4 @@ Recommended minimums:
 - Tag: `http://localhost:3000/tag/{slug}/`
 - Author: `http://localhost:3000/author/{slug}/`
 
+Repository: [github.com/kreationvibestudio/eiconews](https://github.com/kreationvibestudio/eiconews)
