@@ -1,0 +1,15 @@
+{
+  "name": "eiconews",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev:web",
+    "dev:web": "cd apps/web && npm run dev",
+    "dev:cms": "cd apps/cms && npm run dev",
+    "build:web": "cd apps/web && npm run build",
+    "build:cms": "cd apps/cms && npm run build",
+    "lint:web": "cd apps/web && npm run lint",
+    "wp:import": "node scripts/wp-import/index.mjs",
+    "wp:import:dry": "node scripts/wp-import/index.mjs --dry-run"
+  }
+}
+
